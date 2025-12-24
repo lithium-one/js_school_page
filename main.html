@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авиабилеты - SkyTravel</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
+</head>
+<body>
+<header>
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">✈</span>
+                SkyTravel
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#carousel">Самолеты</a></li>
+                    <li><a href="#features">Преимущества</a></li>
+                    <li><a href="#booking">Бронирование</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <section class="hero" id="home">
+        <h1>Путешествуйте с комфортом</h1>
+        <p>Найдите и забронируйте лучшие авиабилеты по самым выгодным ценам. Более 500 авиакомпаний по всему миру.</p>
+    </section>
+
+    <section class="planes-carousel-section" id="carousel">
+        <h2>Самолетики</h2>
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="carousel-item">
+                    <img src="https://blr.com/app/uploads/2022/12/fire-extinguishers.jpg" alt="fire extinguisher">
+                    <div class="carousel-caption">Огнетушитель - отличное решения для вылета в окно</div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2023/12/8134860-16x9.jpg?q=50&fit=crop&w=1600&h=900&dpr=1.5" alt="B2 stealth bomber">
+                    <div class="carousel-caption">Стелс-бомбардировщик B2 (куплен на Таганке)</div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://thekidshouldseethis.com/wp-content/uploads/2017/05/how-to-make-a-paper-airplane-tha.jpg" alt="paper plane">
+                    <div class="carousel-caption">Бумажный самолет (отсутствие провокационных символов не гарантировано)</div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.FQtaP-SgxLbbsb53J8H9bQHaFo%3Fpid%3DApi&f=1&ipt=b2858d51024f35edff77d0190bda6f1eabb70fe1e3134b22d99c7c609febe51f&ipo=images" alt="boioioing">
+                    <div class="carousel-caption">Гинденбург</div>
+                </div>
+            </div>
+            <button class="carousel-btn prev-btn">❮</button>
+            <button class="carousel-btn next-btn">❯</button>
+            <div class="carousel-indicators">
+                <div class="indicator active" data-index="0"></div>
+                <div class="indicator" data-index="1"></div>
+                <div class="indicator" data-index="2"></div>
+                <div class="indicator" data-index="3"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <h2>Почему выбирают нас</h2>
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">💰</div>
+                <h3>Лучшие цены</h3>
+                <p>Не гарантируем самые низкие цены на авиабилеты (как и их актуальность и получение).</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⏱️</div>
+                <h3>Быстрое бронирование</h3>
+                <p>Забронируйте билет всего за 2 года без открытых платежей.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🛡️</div>
+                <h3>Безопасность</h3>
+                <p>Ваши данные записываются. Прямо сейчас.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📞</div>
+                <h3>Поддержка 24/7</h3>
+                <p>Наша служба поддержки не работает, разбирайтесь сами.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="learn-more-section">
+        <h2>Узнайте больше о наших услугах</h2>
+        <button id="learn-more-btn" class="learn-more-btn">Узнать меньше</button>
+    </section>
+
+    <section id="booking">
+        <h2>Забронируйте авиабилет</h2>
+        <form id="booking-form" class="booking-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="full-name">ФИО *</label>
+                    <input type="text" id="full-name" name="full-name" required>
+                    <div class="error-message" id="name-error">Пожалуйста, введите ваше ФИО</div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                    <div class="error-message" id="email-error">Пожалуйста, введите корректный email</div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="birth-year">Год рождения *</label>
+                    <input type="number" id="birth-year" name="birth-year" min="1900" max="2023" required>
+                    <div class="error-message" id="birth-year-error">Год рождения должен быть из 4 цифр (1900-2023)</div>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="79991234567" required>
+                    <div class="error-message" id="phone-error">Телефон должен состоять из 10 цифр</div>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="from">Откуда</label>
+                    <input type="text" id="from" name="from" placeholder="Москва">
+                </div>
+                <div class="form-group">
+                    <label for="to">Куда</label>
+                    <input type="text" id="to" name="to" placeholder="Санкт-Петербург">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="departure-date">Дата вылета</label>
+                    <input type="date" id="departure-date" name="departure-date">
+                </div>
+                <div class="form-group">
+                    <label for="passengers">Количество пассажиров</label>
+                    <select id="passengers" name="passengers">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5+</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submit-btn">Забронировать билет</button>
+        </form>
+    </section>
+</main>
+
+<div id="modal-overlay" class="modal-overlay">
+    <div class="modal">
+        <div class="modal-header">
+            <h3 class="modal-title">Информация</h3>
+            <button class="close-modal">&times;</button>
+        </div>
+        <div class="modal-content">
+            <p>Наш сайт по поиску и бронированию авиабилетов предлагает следующие преимущества:</p>
+            <ul>
+                <li>Поиск билетов по мусоркам в аэропорту</li>
+                <li>Гарантия наличия цены - если найдете дешевле, нам всё равно</li>
+                <li>Мгновенное подтверждение бронирования (негарантированно)</li>
+                <li>Безопасная оплата банковской картой</li>
+                <li>Отсутствие поддержки клиентов</li>
+                <li>Возможность выбора мест в салоне самолета при бронировании</li>
+                <li>Уведомления об изменении статуса рейса</li>
+            </ul>
+            <p>Мы работаем с 10 года и помогли более 2 миллионам клиентов избавиться от денег на счетах</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>© 2025 PTLMY. Все права защищены. Ваша камера включена.</p>
+        <p>Контакты: onion0fgreen@duck.com</p>
+    </div>
+</footer>
+</body>
+</html>
